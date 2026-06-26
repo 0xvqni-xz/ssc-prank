@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSC Results 2026 — Official Countdown</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header class="site-header">
+    <span class="logo">SSC Results Portal</span>
+    <nav>
+      <a href="#countdown">Countdown</a>
+      <a href="#news">News</a>
+      <a href="#guesser">Results Guesser</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="countdown" class="hero">
+      <p class="eyebrow">Bangladesh Education Board</p>
+      <h1>SSC Results 2026</h1>
+      <p class="subtitle">Official release countdown</p>
+
+      <div class="countdown" aria-live="polite">
+        <div class="time-box">
+          <span id="days">00</span>
+          <small>Days</small>
+        </div>
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>Minutes</small>
+        </div>
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>Seconds</small>
+        </div>
+      </div>
+
+      <p class="release-date">Expected: July 20, 2026</p>
+    </section>
+
+    <section id="news" class="card-section">
+      <h2>Latest News</h2>
+      <ul class="news-list">
+        <li>
+          <button class="news-item" type="button" data-prank="news">
+            <span class="tag">Breaking</span>
+            SSC results may release earlier than expected
+          </button>
+        </li>
+        <li>
+          <button class="news-item" type="button" data-prank="news">
+            <span class="tag">Update</span>
+            Board confirms July 20 as official date
+          </button>
+        </li>
+        <li>
+          <button class="news-item" type="button" data-prank="news">
+            <span class="tag">Alert</span>
+            Students urged to check results portal regularly
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <section id="guesser" class="card-section">
+      <h2>Results Guesser</h2>
+      <p class="muted">Enter your roll number and get an AI-powered grade prediction.</p>
+
+      <form id="guesser-form" class="guesser-form">
+        <input type="text" name="roll" placeholder="Roll number" maxlength="10" required />
+        <input type="text" name="board" placeholder="Board (e.g. Dhaka)" required />
+        <button type="submit">Predict My Result</button>
+      </form>
+
+      <p class="fine-print">* For entertainment purposes only</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 SSC Results Portal · Unofficial fan site</p>
+  </footer>
+
+  <div id="win-popup" class="win-popup hidden" role="dialog" aria-modal="true" aria-labelledby="win-message">
+    <div class="win-titlebar">
+      <span>Windows Security</span>
+      <button id="close-popup" type="button" aria-label="Close">&times;</button>
+    </div>
+    <div class="win-body">
+      <div class="win-icon" aria-hidden="true">!</div>
+      <p id="win-message">mara tumi amnio khaba omnio khaba news deikha lav nai ☝️</p>
+    </div>
+    <div class="win-footer">
+      <button id="ok-popup" type="button">OK</button>
+    </div>
+  </div>
+
+  <div id="rick-overlay" class="rick-overlay hidden">
+    <iframe
+      id="rick-video"
+      title="Rick Roll"
+      allow="autoplay; encrypted-media; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+    <button id="close-rick" type="button">Close (you can't escape easily)</button>
+  </div>
+
+  <script src="js/tab-prank.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/news-prank.js"></script>
+  <script src="js/guesser-prank.js"></script>
+</body>
+</html>
